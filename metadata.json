@@ -1,0 +1,6 @@
+{
+  "name": "SwasthyaScribe",
+  "description": "End-to-end voice-to-portal clinical pipeline simulator for rural ASHA workers, featuring multilingual normalization, LLM extraction, deterministic grounding, and offline-first sync.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
